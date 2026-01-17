@@ -1,0 +1,5 @@
+jinja2
+xhtml2pdf==0.2.15
+minio
+psycopg2-binary
+python-dotenv

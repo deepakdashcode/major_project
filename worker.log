@@ -1,0 +1,708 @@
+2026-01-17 11:35:16,742 [INFO] Worker started for range 1 - 100
+2026-01-17 11:35:16,785 [INFO] Job created: fccca342-449a-406e-a2cb-1d4608646559
+2026-01-17 11:35:16,817 [INFO] Task created: 90f18811-29fb-4f80-a923-1e91a122ec91
+2026-01-17 11:35:16,862 [INFO] Fetched 100 DB rows
+2026-01-17 11:35:16,864 [INFO] Grouped into 100 clients
+2026-01-17 11:35:16,864 [INFO] Generating PDF for client 4271d613-8bb4-4ef1-8ee8-71a1d103672f
+2026-01-17 11:35:16,865 [INFO] Rendering HTML from template
+2026-01-17 11:35:16,875 [INFO] Generating PDF in memory
+2026-01-17 11:35:16,940 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:17,042 [INFO] PDF uploaded successfully: 4271d613-8bb4-4ef1-8ee8-71a1d103672f.pdf
+2026-01-17 11:35:17,042 [ERROR] Failed to generate PDF for 4271d613-8bb4-4ef1-8ee8-71a1d103672f: PDF file not created
+2026-01-17 11:35:17,104 [INFO] Generating PDF for client 59149b87-c5b6-4638-aa68-012f52d348b1
+2026-01-17 11:35:17,104 [INFO] Rendering HTML from template
+2026-01-17 11:35:17,105 [INFO] Generating PDF in memory
+2026-01-17 11:35:17,139 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:17,193 [INFO] PDF uploaded successfully: 59149b87-c5b6-4638-aa68-012f52d348b1.pdf
+2026-01-17 11:35:17,193 [ERROR] Failed to generate PDF for 59149b87-c5b6-4638-aa68-012f52d348b1: PDF file not created
+2026-01-17 11:35:17,267 [INFO] Generating PDF for client 3063d4b3-0e2a-4aab-ba5b-3365d7be7a9a
+2026-01-17 11:35:17,267 [INFO] Rendering HTML from template
+2026-01-17 11:35:17,268 [INFO] Generating PDF in memory
+2026-01-17 11:35:17,300 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:17,353 [INFO] PDF uploaded successfully: 3063d4b3-0e2a-4aab-ba5b-3365d7be7a9a.pdf
+2026-01-17 11:35:17,354 [ERROR] Failed to generate PDF for 3063d4b3-0e2a-4aab-ba5b-3365d7be7a9a: PDF file not created
+2026-01-17 11:35:17,412 [INFO] Generating PDF for client ad4e59b7-2a7a-43ee-8805-33cc087574c2
+2026-01-17 11:35:17,413 [INFO] Rendering HTML from template
+2026-01-17 11:35:17,413 [INFO] Generating PDF in memory
+2026-01-17 11:35:17,447 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:17,502 [INFO] PDF uploaded successfully: ad4e59b7-2a7a-43ee-8805-33cc087574c2.pdf
+2026-01-17 11:35:17,502 [ERROR] Failed to generate PDF for ad4e59b7-2a7a-43ee-8805-33cc087574c2: PDF file not created
+2026-01-17 11:35:17,578 [INFO] Generating PDF for client bf99d893-85ea-42e3-8b2d-95a92f480fe3
+2026-01-17 11:35:17,578 [INFO] Rendering HTML from template
+2026-01-17 11:35:17,579 [INFO] Generating PDF in memory
+2026-01-17 11:35:17,614 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:17,666 [INFO] PDF uploaded successfully: bf99d893-85ea-42e3-8b2d-95a92f480fe3.pdf
+2026-01-17 11:35:17,667 [ERROR] Failed to generate PDF for bf99d893-85ea-42e3-8b2d-95a92f480fe3: PDF file not created
+2026-01-17 11:35:17,723 [INFO] Generating PDF for client 3d1a373a-0577-40b3-b88a-51b1d9bb769a
+2026-01-17 11:35:17,724 [INFO] Rendering HTML from template
+2026-01-17 11:35:17,724 [INFO] Generating PDF in memory
+2026-01-17 11:35:17,761 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:17,814 [INFO] PDF uploaded successfully: 3d1a373a-0577-40b3-b88a-51b1d9bb769a.pdf
+2026-01-17 11:35:17,814 [ERROR] Failed to generate PDF for 3d1a373a-0577-40b3-b88a-51b1d9bb769a: PDF file not created
+2026-01-17 11:35:17,878 [INFO] Generating PDF for client 39583949-f920-4b9b-ba00-f48454fb0c45
+2026-01-17 11:35:17,879 [INFO] Rendering HTML from template
+2026-01-17 11:35:17,880 [INFO] Generating PDF in memory
+2026-01-17 11:35:17,911 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:17,962 [INFO] PDF uploaded successfully: 39583949-f920-4b9b-ba00-f48454fb0c45.pdf
+2026-01-17 11:35:17,962 [ERROR] Failed to generate PDF for 39583949-f920-4b9b-ba00-f48454fb0c45: PDF file not created
+2026-01-17 11:35:18,029 [INFO] Generating PDF for client b0ca6fc1-be90-4dba-b7e1-ecf7161dee19
+2026-01-17 11:35:18,029 [INFO] Rendering HTML from template
+2026-01-17 11:35:18,030 [INFO] Generating PDF in memory
+2026-01-17 11:35:18,062 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:18,114 [INFO] PDF uploaded successfully: b0ca6fc1-be90-4dba-b7e1-ecf7161dee19.pdf
+2026-01-17 11:35:18,114 [ERROR] Failed to generate PDF for b0ca6fc1-be90-4dba-b7e1-ecf7161dee19: PDF file not created
+2026-01-17 11:35:18,178 [INFO] Generating PDF for client a7f48f78-ab2b-4408-a4ba-bcf8e144162b
+2026-01-17 11:35:18,178 [INFO] Rendering HTML from template
+2026-01-17 11:35:18,179 [INFO] Generating PDF in memory
+2026-01-17 11:35:18,212 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:18,258 [INFO] PDF uploaded successfully: a7f48f78-ab2b-4408-a4ba-bcf8e144162b.pdf
+2026-01-17 11:35:18,259 [ERROR] Failed to generate PDF for a7f48f78-ab2b-4408-a4ba-bcf8e144162b: PDF file not created
+2026-01-17 11:35:18,326 [INFO] Generating PDF for client af04cf13-ea94-4e00-ba14-737cc71466f1
+2026-01-17 11:35:18,326 [INFO] Rendering HTML from template
+2026-01-17 11:35:18,327 [INFO] Generating PDF in memory
+2026-01-17 11:35:18,360 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:18,419 [INFO] PDF uploaded successfully: af04cf13-ea94-4e00-ba14-737cc71466f1.pdf
+2026-01-17 11:35:18,419 [ERROR] Failed to generate PDF for af04cf13-ea94-4e00-ba14-737cc71466f1: PDF file not created
+2026-01-17 11:35:18,490 [INFO] Generating PDF for client 900e92f9-53fe-4842-a5f0-32a98d377a39
+2026-01-17 11:35:18,490 [INFO] Rendering HTML from template
+2026-01-17 11:35:18,492 [INFO] Generating PDF in memory
+2026-01-17 11:35:18,549 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:18,615 [INFO] PDF uploaded successfully: 900e92f9-53fe-4842-a5f0-32a98d377a39.pdf
+2026-01-17 11:35:18,615 [ERROR] Failed to generate PDF for 900e92f9-53fe-4842-a5f0-32a98d377a39: PDF file not created
+2026-01-17 11:35:18,682 [INFO] Generating PDF for client f662060e-193c-4908-8256-99c04e373428
+2026-01-17 11:35:18,682 [INFO] Rendering HTML from template
+2026-01-17 11:35:18,683 [INFO] Generating PDF in memory
+2026-01-17 11:35:18,718 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:18,777 [INFO] PDF uploaded successfully: f662060e-193c-4908-8256-99c04e373428.pdf
+2026-01-17 11:35:18,777 [ERROR] Failed to generate PDF for f662060e-193c-4908-8256-99c04e373428: PDF file not created
+2026-01-17 11:35:18,855 [INFO] Generating PDF for client bf74ce8c-6c2b-4cce-943d-0f43c9279c23
+2026-01-17 11:35:18,855 [INFO] Rendering HTML from template
+2026-01-17 11:35:18,856 [INFO] Generating PDF in memory
+2026-01-17 11:35:18,889 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:18,941 [INFO] PDF uploaded successfully: bf74ce8c-6c2b-4cce-943d-0f43c9279c23.pdf
+2026-01-17 11:35:18,942 [ERROR] Failed to generate PDF for bf74ce8c-6c2b-4cce-943d-0f43c9279c23: PDF file not created
+2026-01-17 11:35:19,013 [INFO] Generating PDF for client 858548cd-534e-4389-83f3-49d1ef4e27a4
+2026-01-17 11:35:19,014 [INFO] Rendering HTML from template
+2026-01-17 11:35:19,015 [INFO] Generating PDF in memory
+2026-01-17 11:35:19,065 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:19,140 [INFO] PDF uploaded successfully: 858548cd-534e-4389-83f3-49d1ef4e27a4.pdf
+2026-01-17 11:35:19,141 [ERROR] Failed to generate PDF for 858548cd-534e-4389-83f3-49d1ef4e27a4: PDF file not created
+2026-01-17 11:35:19,204 [INFO] Generating PDF for client 69b9bc9b-e6e4-43f7-9e8e-3dc342229c82
+2026-01-17 11:35:19,205 [INFO] Rendering HTML from template
+2026-01-17 11:35:19,205 [INFO] Generating PDF in memory
+2026-01-17 11:35:19,236 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:19,289 [INFO] PDF uploaded successfully: 69b9bc9b-e6e4-43f7-9e8e-3dc342229c82.pdf
+2026-01-17 11:35:19,289 [ERROR] Failed to generate PDF for 69b9bc9b-e6e4-43f7-9e8e-3dc342229c82: PDF file not created
+2026-01-17 11:35:19,356 [INFO] Generating PDF for client 27c65a61-6435-47c0-8789-74e0f46dc5f7
+2026-01-17 11:35:19,357 [INFO] Rendering HTML from template
+2026-01-17 11:35:19,357 [INFO] Generating PDF in memory
+2026-01-17 11:35:19,388 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:19,440 [INFO] PDF uploaded successfully: 27c65a61-6435-47c0-8789-74e0f46dc5f7.pdf
+2026-01-17 11:35:19,441 [ERROR] Failed to generate PDF for 27c65a61-6435-47c0-8789-74e0f46dc5f7: PDF file not created
+2026-01-17 11:35:19,513 [INFO] Generating PDF for client 23ffb340-dd32-4082-9050-8a59fe43e8bf
+2026-01-17 11:35:19,514 [INFO] Rendering HTML from template
+2026-01-17 11:35:19,514 [INFO] Generating PDF in memory
+2026-01-17 11:35:19,547 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:19,599 [INFO] PDF uploaded successfully: 23ffb340-dd32-4082-9050-8a59fe43e8bf.pdf
+2026-01-17 11:35:19,599 [ERROR] Failed to generate PDF for 23ffb340-dd32-4082-9050-8a59fe43e8bf: PDF file not created
+2026-01-17 11:35:19,658 [INFO] Generating PDF for client 5d1f19ec-5a16-415d-9643-e91587793c21
+2026-01-17 11:35:19,659 [INFO] Rendering HTML from template
+2026-01-17 11:35:19,659 [INFO] Generating PDF in memory
+2026-01-17 11:35:19,692 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:19,745 [INFO] PDF uploaded successfully: 5d1f19ec-5a16-415d-9643-e91587793c21.pdf
+2026-01-17 11:35:19,746 [ERROR] Failed to generate PDF for 5d1f19ec-5a16-415d-9643-e91587793c21: PDF file not created
+2026-01-17 11:35:19,819 [INFO] Generating PDF for client dbaa09e8-d6bb-4a38-a7ae-25396995ab93
+2026-01-17 11:35:19,819 [INFO] Rendering HTML from template
+2026-01-17 11:35:19,820 [INFO] Generating PDF in memory
+2026-01-17 11:35:19,851 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:19,907 [INFO] PDF uploaded successfully: dbaa09e8-d6bb-4a38-a7ae-25396995ab93.pdf
+2026-01-17 11:35:19,908 [ERROR] Failed to generate PDF for dbaa09e8-d6bb-4a38-a7ae-25396995ab93: PDF file not created
+2026-01-17 11:35:19,975 [INFO] Generating PDF for client 240fc54b-266d-4aa0-9742-7f3d176f8272
+2026-01-17 11:35:19,976 [INFO] Rendering HTML from template
+2026-01-17 11:35:19,976 [INFO] Generating PDF in memory
+2026-01-17 11:35:20,009 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:20,063 [INFO] PDF uploaded successfully: 240fc54b-266d-4aa0-9742-7f3d176f8272.pdf
+2026-01-17 11:35:20,064 [ERROR] Failed to generate PDF for 240fc54b-266d-4aa0-9742-7f3d176f8272: PDF file not created
+2026-01-17 11:35:20,135 [INFO] Generating PDF for client 371f8d2b-a4fd-4a38-a5eb-e8f8cc9e4a51
+2026-01-17 11:35:20,136 [INFO] Rendering HTML from template
+2026-01-17 11:35:20,137 [INFO] Generating PDF in memory
+2026-01-17 11:35:20,168 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:20,222 [INFO] PDF uploaded successfully: 371f8d2b-a4fd-4a38-a5eb-e8f8cc9e4a51.pdf
+2026-01-17 11:35:20,222 [ERROR] Failed to generate PDF for 371f8d2b-a4fd-4a38-a5eb-e8f8cc9e4a51: PDF file not created
+2026-01-17 11:35:20,281 [INFO] Generating PDF for client 41a5a5f6-efee-464c-b1e0-c0c007da7bb3
+2026-01-17 11:35:20,282 [INFO] Rendering HTML from template
+2026-01-17 11:35:20,282 [INFO] Generating PDF in memory
+2026-01-17 11:35:20,315 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:20,366 [INFO] PDF uploaded successfully: 41a5a5f6-efee-464c-b1e0-c0c007da7bb3.pdf
+2026-01-17 11:35:20,366 [ERROR] Failed to generate PDF for 41a5a5f6-efee-464c-b1e0-c0c007da7bb3: PDF file not created
+2026-01-17 11:35:20,441 [INFO] Generating PDF for client 300bbad7-cafd-472a-90d1-0ff4b5b63054
+2026-01-17 11:35:20,442 [INFO] Rendering HTML from template
+2026-01-17 11:35:20,443 [INFO] Generating PDF in memory
+2026-01-17 11:35:20,481 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:20,534 [INFO] PDF uploaded successfully: 300bbad7-cafd-472a-90d1-0ff4b5b63054.pdf
+2026-01-17 11:35:20,535 [ERROR] Failed to generate PDF for 300bbad7-cafd-472a-90d1-0ff4b5b63054: PDF file not created
+2026-01-17 11:35:20,607 [INFO] Generating PDF for client 0a3e1729-08cf-4a5b-baaa-c3ab8e4f8d0d
+2026-01-17 11:35:20,608 [INFO] Rendering HTML from template
+2026-01-17 11:35:20,608 [INFO] Generating PDF in memory
+2026-01-17 11:35:20,644 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:20,695 [INFO] PDF uploaded successfully: 0a3e1729-08cf-4a5b-baaa-c3ab8e4f8d0d.pdf
+2026-01-17 11:35:20,696 [ERROR] Failed to generate PDF for 0a3e1729-08cf-4a5b-baaa-c3ab8e4f8d0d: PDF file not created
+2026-01-17 11:35:20,762 [INFO] Generating PDF for client 3c6ae0ab-dcbe-4e36-b888-05c86094dc22
+2026-01-17 11:35:20,762 [INFO] Rendering HTML from template
+2026-01-17 11:35:20,763 [INFO] Generating PDF in memory
+2026-01-17 11:35:20,800 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:20,848 [INFO] PDF uploaded successfully: 3c6ae0ab-dcbe-4e36-b888-05c86094dc22.pdf
+2026-01-17 11:35:20,849 [ERROR] Failed to generate PDF for 3c6ae0ab-dcbe-4e36-b888-05c86094dc22: PDF file not created
+2026-01-17 11:35:20,906 [INFO] Generating PDF for client 1622827d-36de-4dd3-80cb-4b2c444e49fa
+2026-01-17 11:35:20,907 [INFO] Rendering HTML from template
+2026-01-17 11:35:20,907 [INFO] Generating PDF in memory
+2026-01-17 11:35:20,941 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:20,990 [INFO] PDF uploaded successfully: 1622827d-36de-4dd3-80cb-4b2c444e49fa.pdf
+2026-01-17 11:35:20,990 [ERROR] Failed to generate PDF for 1622827d-36de-4dd3-80cb-4b2c444e49fa: PDF file not created
+2026-01-17 11:35:21,052 [INFO] Generating PDF for client 63087206-63b0-4055-9c37-fa384532c2d7
+2026-01-17 11:35:21,052 [INFO] Rendering HTML from template
+2026-01-17 11:35:21,053 [INFO] Generating PDF in memory
+2026-01-17 11:35:21,122 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:21,189 [INFO] PDF uploaded successfully: 63087206-63b0-4055-9c37-fa384532c2d7.pdf
+2026-01-17 11:35:21,189 [ERROR] Failed to generate PDF for 63087206-63b0-4055-9c37-fa384532c2d7: PDF file not created
+2026-01-17 11:35:21,275 [INFO] Generating PDF for client b750d2c0-4cce-4ba0-a5ea-70bba2e368fb
+2026-01-17 11:35:21,277 [INFO] Rendering HTML from template
+2026-01-17 11:35:21,277 [INFO] Generating PDF in memory
+2026-01-17 11:35:21,326 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:21,392 [INFO] PDF uploaded successfully: b750d2c0-4cce-4ba0-a5ea-70bba2e368fb.pdf
+2026-01-17 11:35:21,393 [ERROR] Failed to generate PDF for b750d2c0-4cce-4ba0-a5ea-70bba2e368fb: PDF file not created
+2026-01-17 11:35:21,464 [INFO] Generating PDF for client b375f0a7-2878-4794-8251-d73395371b56
+2026-01-17 11:35:21,466 [INFO] Rendering HTML from template
+2026-01-17 11:35:21,467 [INFO] Generating PDF in memory
+2026-01-17 11:35:21,510 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:21,564 [INFO] PDF uploaded successfully: b375f0a7-2878-4794-8251-d73395371b56.pdf
+2026-01-17 11:35:21,565 [ERROR] Failed to generate PDF for b375f0a7-2878-4794-8251-d73395371b56: PDF file not created
+2026-01-17 11:35:21,633 [INFO] Generating PDF for client 4c7ee158-349a-4dca-bfe5-bb024eb6fb26
+2026-01-17 11:35:21,634 [INFO] Rendering HTML from template
+2026-01-17 11:35:21,634 [INFO] Generating PDF in memory
+2026-01-17 11:35:21,673 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:21,732 [INFO] PDF uploaded successfully: 4c7ee158-349a-4dca-bfe5-bb024eb6fb26.pdf
+2026-01-17 11:35:21,733 [ERROR] Failed to generate PDF for 4c7ee158-349a-4dca-bfe5-bb024eb6fb26: PDF file not created
+2026-01-17 11:35:21,802 [INFO] Generating PDF for client ebba9e47-2402-4d3c-83c4-b906d3fc2d63
+2026-01-17 11:35:21,802 [INFO] Rendering HTML from template
+2026-01-17 11:35:21,803 [INFO] Generating PDF in memory
+2026-01-17 11:35:21,834 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:21,886 [INFO] PDF uploaded successfully: ebba9e47-2402-4d3c-83c4-b906d3fc2d63.pdf
+2026-01-17 11:35:21,886 [ERROR] Failed to generate PDF for ebba9e47-2402-4d3c-83c4-b906d3fc2d63: PDF file not created
+2026-01-17 11:35:21,948 [INFO] Generating PDF for client ba71064a-1c33-4d64-8c25-938d3d15bcba
+2026-01-17 11:35:21,948 [INFO] Rendering HTML from template
+2026-01-17 11:35:21,949 [INFO] Generating PDF in memory
+2026-01-17 11:35:21,986 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:22,041 [INFO] PDF uploaded successfully: ba71064a-1c33-4d64-8c25-938d3d15bcba.pdf
+2026-01-17 11:35:22,041 [ERROR] Failed to generate PDF for ba71064a-1c33-4d64-8c25-938d3d15bcba: PDF file not created
+2026-01-17 11:35:22,114 [INFO] Generating PDF for client 761f7bd6-54be-4dfa-bfb6-05693502313a
+2026-01-17 11:35:22,114 [INFO] Rendering HTML from template
+2026-01-17 11:35:22,115 [INFO] Generating PDF in memory
+2026-01-17 11:35:22,147 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:22,196 [INFO] PDF uploaded successfully: 761f7bd6-54be-4dfa-bfb6-05693502313a.pdf
+2026-01-17 11:35:22,196 [ERROR] Failed to generate PDF for 761f7bd6-54be-4dfa-bfb6-05693502313a: PDF file not created
+2026-01-17 11:35:22,262 [INFO] Generating PDF for client 522cb68c-6f69-47fb-bf0e-220d63801fea
+2026-01-17 11:35:22,263 [INFO] Rendering HTML from template
+2026-01-17 11:35:22,264 [INFO] Generating PDF in memory
+2026-01-17 11:35:22,296 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:22,345 [INFO] PDF uploaded successfully: 522cb68c-6f69-47fb-bf0e-220d63801fea.pdf
+2026-01-17 11:35:22,345 [ERROR] Failed to generate PDF for 522cb68c-6f69-47fb-bf0e-220d63801fea: PDF file not created
+2026-01-17 11:35:22,410 [INFO] Generating PDF for client 1c715b9a-45c8-468b-8e16-a862674b6b9a
+2026-01-17 11:35:22,410 [INFO] Rendering HTML from template
+2026-01-17 11:35:22,411 [INFO] Generating PDF in memory
+2026-01-17 11:35:22,445 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:22,497 [INFO] PDF uploaded successfully: 1c715b9a-45c8-468b-8e16-a862674b6b9a.pdf
+2026-01-17 11:35:22,497 [ERROR] Failed to generate PDF for 1c715b9a-45c8-468b-8e16-a862674b6b9a: PDF file not created
+2026-01-17 11:35:22,557 [INFO] Generating PDF for client 5bad3ece-4ff7-4384-b107-2340fa33e814
+2026-01-17 11:35:22,558 [INFO] Rendering HTML from template
+2026-01-17 11:35:22,558 [INFO] Generating PDF in memory
+2026-01-17 11:35:22,593 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:22,637 [INFO] PDF uploaded successfully: 5bad3ece-4ff7-4384-b107-2340fa33e814.pdf
+2026-01-17 11:35:22,637 [ERROR] Failed to generate PDF for 5bad3ece-4ff7-4384-b107-2340fa33e814: PDF file not created
+2026-01-17 11:35:22,703 [INFO] Generating PDF for client 1a3f000a-b1d7-4535-8e11-b22576c4edd4
+2026-01-17 11:35:22,703 [INFO] Rendering HTML from template
+2026-01-17 11:35:22,704 [INFO] Generating PDF in memory
+2026-01-17 11:35:22,735 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:22,787 [INFO] PDF uploaded successfully: 1a3f000a-b1d7-4535-8e11-b22576c4edd4.pdf
+2026-01-17 11:35:22,787 [ERROR] Failed to generate PDF for 1a3f000a-b1d7-4535-8e11-b22576c4edd4: PDF file not created
+2026-01-17 11:35:22,849 [INFO] Generating PDF for client b7a0ac42-5348-4c9a-87bb-a30c35bb536f
+2026-01-17 11:35:22,850 [INFO] Rendering HTML from template
+2026-01-17 11:35:22,850 [INFO] Generating PDF in memory
+2026-01-17 11:35:22,886 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:22,935 [INFO] PDF uploaded successfully: b7a0ac42-5348-4c9a-87bb-a30c35bb536f.pdf
+2026-01-17 11:35:22,936 [ERROR] Failed to generate PDF for b7a0ac42-5348-4c9a-87bb-a30c35bb536f: PDF file not created
+2026-01-17 11:35:23,000 [INFO] Generating PDF for client c108c543-5039-4838-8f76-0ed0e7d5f216
+2026-01-17 11:35:23,001 [INFO] Rendering HTML from template
+2026-01-17 11:35:23,002 [INFO] Generating PDF in memory
+2026-01-17 11:35:23,035 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:23,090 [INFO] PDF uploaded successfully: c108c543-5039-4838-8f76-0ed0e7d5f216.pdf
+2026-01-17 11:35:23,090 [ERROR] Failed to generate PDF for c108c543-5039-4838-8f76-0ed0e7d5f216: PDF file not created
+2026-01-17 11:35:23,150 [INFO] Generating PDF for client 36f97bd2-7fc4-4f54-a0f6-15df55f0612c
+2026-01-17 11:35:23,151 [INFO] Rendering HTML from template
+2026-01-17 11:35:23,152 [INFO] Generating PDF in memory
+2026-01-17 11:35:23,184 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:23,236 [INFO] PDF uploaded successfully: 36f97bd2-7fc4-4f54-a0f6-15df55f0612c.pdf
+2026-01-17 11:35:23,237 [ERROR] Failed to generate PDF for 36f97bd2-7fc4-4f54-a0f6-15df55f0612c: PDF file not created
+2026-01-17 11:35:23,296 [INFO] Generating PDF for client 5a0a33f4-b8d9-4088-b58b-d8f51328757d
+2026-01-17 11:35:23,297 [INFO] Rendering HTML from template
+2026-01-17 11:35:23,297 [INFO] Generating PDF in memory
+2026-01-17 11:35:23,346 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:23,406 [INFO] PDF uploaded successfully: 5a0a33f4-b8d9-4088-b58b-d8f51328757d.pdf
+2026-01-17 11:35:23,407 [ERROR] Failed to generate PDF for 5a0a33f4-b8d9-4088-b58b-d8f51328757d: PDF file not created
+2026-01-17 11:35:23,475 [INFO] Generating PDF for client 24f1becf-8d1d-4127-ab03-c7948e0acf06
+2026-01-17 11:35:23,476 [INFO] Rendering HTML from template
+2026-01-17 11:35:23,477 [INFO] Generating PDF in memory
+2026-01-17 11:35:23,507 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:23,557 [INFO] PDF uploaded successfully: 24f1becf-8d1d-4127-ab03-c7948e0acf06.pdf
+2026-01-17 11:35:23,557 [ERROR] Failed to generate PDF for 24f1becf-8d1d-4127-ab03-c7948e0acf06: PDF file not created
+2026-01-17 11:35:23,619 [INFO] Generating PDF for client 7370c560-caf4-435e-8a53-ef9aca2a3876
+2026-01-17 11:35:23,620 [INFO] Rendering HTML from template
+2026-01-17 11:35:23,620 [INFO] Generating PDF in memory
+2026-01-17 11:35:23,652 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:23,699 [INFO] PDF uploaded successfully: 7370c560-caf4-435e-8a53-ef9aca2a3876.pdf
+2026-01-17 11:35:23,700 [ERROR] Failed to generate PDF for 7370c560-caf4-435e-8a53-ef9aca2a3876: PDF file not created
+2026-01-17 11:35:23,770 [INFO] Generating PDF for client 94b78e20-08a9-4c0a-b18e-66aa2bb60030
+2026-01-17 11:35:23,770 [INFO] Rendering HTML from template
+2026-01-17 11:35:23,771 [INFO] Generating PDF in memory
+2026-01-17 11:35:23,803 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:23,855 [INFO] PDF uploaded successfully: 94b78e20-08a9-4c0a-b18e-66aa2bb60030.pdf
+2026-01-17 11:35:23,855 [ERROR] Failed to generate PDF for 94b78e20-08a9-4c0a-b18e-66aa2bb60030: PDF file not created
+2026-01-17 11:35:23,915 [INFO] Generating PDF for client bf2815b8-0a7d-4181-b228-8bf009678acc
+2026-01-17 11:35:23,915 [INFO] Rendering HTML from template
+2026-01-17 11:35:23,916 [INFO] Generating PDF in memory
+2026-01-17 11:35:23,947 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:23,995 [INFO] PDF uploaded successfully: bf2815b8-0a7d-4181-b228-8bf009678acc.pdf
+2026-01-17 11:35:23,996 [ERROR] Failed to generate PDF for bf2815b8-0a7d-4181-b228-8bf009678acc: PDF file not created
+2026-01-17 11:35:24,070 [INFO] Generating PDF for client a3b913a2-54bd-4e7d-85ef-0450b8b24131
+2026-01-17 11:35:24,071 [INFO] Rendering HTML from template
+2026-01-17 11:35:24,072 [INFO] Generating PDF in memory
+2026-01-17 11:35:24,119 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:24,178 [INFO] PDF uploaded successfully: a3b913a2-54bd-4e7d-85ef-0450b8b24131.pdf
+2026-01-17 11:35:24,178 [ERROR] Failed to generate PDF for a3b913a2-54bd-4e7d-85ef-0450b8b24131: PDF file not created
+2026-01-17 11:35:24,245 [INFO] Generating PDF for client bd91bf46-2c2f-4db2-8bdd-0c88f3489cdb
+2026-01-17 11:35:24,245 [INFO] Rendering HTML from template
+2026-01-17 11:35:24,246 [INFO] Generating PDF in memory
+2026-01-17 11:35:24,278 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:24,331 [INFO] PDF uploaded successfully: bd91bf46-2c2f-4db2-8bdd-0c88f3489cdb.pdf
+2026-01-17 11:35:24,332 [ERROR] Failed to generate PDF for bd91bf46-2c2f-4db2-8bdd-0c88f3489cdb: PDF file not created
+2026-01-17 11:35:24,404 [INFO] Generating PDF for client 1969bdde-42f1-4df9-ab40-7be222b72b84
+2026-01-17 11:35:24,404 [INFO] Rendering HTML from template
+2026-01-17 11:35:24,405 [INFO] Generating PDF in memory
+2026-01-17 11:35:24,449 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:24,505 [INFO] PDF uploaded successfully: 1969bdde-42f1-4df9-ab40-7be222b72b84.pdf
+2026-01-17 11:35:24,506 [ERROR] Failed to generate PDF for 1969bdde-42f1-4df9-ab40-7be222b72b84: PDF file not created
+2026-01-17 11:35:24,569 [INFO] Generating PDF for client 319ed7af-63c2-4d36-a9b2-b97c89b02547
+2026-01-17 11:35:24,570 [INFO] Rendering HTML from template
+2026-01-17 11:35:24,570 [INFO] Generating PDF in memory
+2026-01-17 11:35:24,601 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:24,657 [INFO] PDF uploaded successfully: 319ed7af-63c2-4d36-a9b2-b97c89b02547.pdf
+2026-01-17 11:35:24,657 [ERROR] Failed to generate PDF for 319ed7af-63c2-4d36-a9b2-b97c89b02547: PDF file not created
+2026-01-17 11:35:24,716 [INFO] Generating PDF for client a9e375be-0232-4429-a3e5-4cd8f85f3748
+2026-01-17 11:35:24,717 [INFO] Rendering HTML from template
+2026-01-17 11:35:24,717 [INFO] Generating PDF in memory
+2026-01-17 11:35:24,750 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:24,803 [INFO] PDF uploaded successfully: a9e375be-0232-4429-a3e5-4cd8f85f3748.pdf
+2026-01-17 11:35:24,803 [ERROR] Failed to generate PDF for a9e375be-0232-4429-a3e5-4cd8f85f3748: PDF file not created
+2026-01-17 11:35:24,869 [INFO] Generating PDF for client ec42d5c7-8ce6-420d-aa8f-df8b153de662
+2026-01-17 11:35:24,870 [INFO] Rendering HTML from template
+2026-01-17 11:35:24,870 [INFO] Generating PDF in memory
+2026-01-17 11:35:24,904 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:24,958 [INFO] PDF uploaded successfully: ec42d5c7-8ce6-420d-aa8f-df8b153de662.pdf
+2026-01-17 11:35:24,958 [ERROR] Failed to generate PDF for ec42d5c7-8ce6-420d-aa8f-df8b153de662: PDF file not created
+2026-01-17 11:35:25,026 [INFO] Generating PDF for client 43f0476a-4ac4-47af-baab-acdcca68dafc
+2026-01-17 11:35:25,027 [INFO] Rendering HTML from template
+2026-01-17 11:35:25,027 [INFO] Generating PDF in memory
+2026-01-17 11:35:25,060 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:25,111 [INFO] PDF uploaded successfully: 43f0476a-4ac4-47af-baab-acdcca68dafc.pdf
+2026-01-17 11:35:25,112 [ERROR] Failed to generate PDF for 43f0476a-4ac4-47af-baab-acdcca68dafc: PDF file not created
+2026-01-17 11:35:25,169 [INFO] Generating PDF for client 0b646af0-0e28-40dc-a5da-c0b74b73129c
+2026-01-17 11:35:25,169 [INFO] Rendering HTML from template
+2026-01-17 11:35:25,170 [INFO] Generating PDF in memory
+2026-01-17 11:35:25,201 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:25,253 [INFO] PDF uploaded successfully: 0b646af0-0e28-40dc-a5da-c0b74b73129c.pdf
+2026-01-17 11:35:25,253 [ERROR] Failed to generate PDF for 0b646af0-0e28-40dc-a5da-c0b74b73129c: PDF file not created
+2026-01-17 11:35:25,309 [INFO] Generating PDF for client 6da47a63-a47d-425c-b129-e197c2027897
+2026-01-17 11:35:25,310 [INFO] Rendering HTML from template
+2026-01-17 11:35:25,310 [INFO] Generating PDF in memory
+2026-01-17 11:35:25,342 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:25,392 [INFO] PDF uploaded successfully: 6da47a63-a47d-425c-b129-e197c2027897.pdf
+2026-01-17 11:35:25,393 [ERROR] Failed to generate PDF for 6da47a63-a47d-425c-b129-e197c2027897: PDF file not created
+2026-01-17 11:35:25,453 [INFO] Generating PDF for client 767d69b4-1a82-4289-8268-db9d5aa48d48
+2026-01-17 11:35:25,454 [INFO] Rendering HTML from template
+2026-01-17 11:35:25,455 [INFO] Generating PDF in memory
+2026-01-17 11:35:25,501 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:25,563 [INFO] PDF uploaded successfully: 767d69b4-1a82-4289-8268-db9d5aa48d48.pdf
+2026-01-17 11:35:25,563 [ERROR] Failed to generate PDF for 767d69b4-1a82-4289-8268-db9d5aa48d48: PDF file not created
+2026-01-17 11:35:25,630 [INFO] Generating PDF for client 85119c2f-752e-41d5-b6db-7c6f85a96907
+2026-01-17 11:35:25,630 [INFO] Rendering HTML from template
+2026-01-17 11:35:25,631 [INFO] Generating PDF in memory
+2026-01-17 11:35:25,664 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:25,719 [INFO] PDF uploaded successfully: 85119c2f-752e-41d5-b6db-7c6f85a96907.pdf
+2026-01-17 11:35:25,720 [ERROR] Failed to generate PDF for 85119c2f-752e-41d5-b6db-7c6f85a96907: PDF file not created
+2026-01-17 11:35:25,790 [INFO] Generating PDF for client be609463-23e7-4fc1-beca-71059ef2cbd9
+2026-01-17 11:35:25,790 [INFO] Rendering HTML from template
+2026-01-17 11:35:25,791 [INFO] Generating PDF in memory
+2026-01-17 11:35:25,829 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:25,882 [INFO] PDF uploaded successfully: be609463-23e7-4fc1-beca-71059ef2cbd9.pdf
+2026-01-17 11:35:25,883 [ERROR] Failed to generate PDF for be609463-23e7-4fc1-beca-71059ef2cbd9: PDF file not created
+2026-01-17 11:35:25,947 [INFO] Generating PDF for client 6aee1b2f-64ff-4b1f-822d-18b9ec4b3a4f
+2026-01-17 11:35:25,948 [INFO] Rendering HTML from template
+2026-01-17 11:35:25,948 [INFO] Generating PDF in memory
+2026-01-17 11:35:25,983 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:26,040 [INFO] PDF uploaded successfully: 6aee1b2f-64ff-4b1f-822d-18b9ec4b3a4f.pdf
+2026-01-17 11:35:26,041 [ERROR] Failed to generate PDF for 6aee1b2f-64ff-4b1f-822d-18b9ec4b3a4f: PDF file not created
+2026-01-17 11:35:26,115 [INFO] Generating PDF for client 3c4c13f2-dde2-47ae-ae71-bdfff00a7f00
+2026-01-17 11:35:26,116 [INFO] Rendering HTML from template
+2026-01-17 11:35:26,117 [INFO] Generating PDF in memory
+2026-01-17 11:35:26,150 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:26,201 [INFO] PDF uploaded successfully: 3c4c13f2-dde2-47ae-ae71-bdfff00a7f00.pdf
+2026-01-17 11:35:26,201 [ERROR] Failed to generate PDF for 3c4c13f2-dde2-47ae-ae71-bdfff00a7f00: PDF file not created
+2026-01-17 11:35:26,263 [INFO] Generating PDF for client 9ee36b78-2fab-46f2-ad66-78c228231f2c
+2026-01-17 11:35:26,264 [INFO] Rendering HTML from template
+2026-01-17 11:35:26,265 [INFO] Generating PDF in memory
+2026-01-17 11:35:26,297 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:26,347 [INFO] PDF uploaded successfully: 9ee36b78-2fab-46f2-ad66-78c228231f2c.pdf
+2026-01-17 11:35:26,348 [ERROR] Failed to generate PDF for 9ee36b78-2fab-46f2-ad66-78c228231f2c: PDF file not created
+2026-01-17 11:35:26,408 [INFO] Generating PDF for client a7778638-eba7-4a7f-a670-ca6b01d35aff
+2026-01-17 11:35:26,408 [INFO] Rendering HTML from template
+2026-01-17 11:35:26,409 [INFO] Generating PDF in memory
+2026-01-17 11:35:26,441 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:26,490 [INFO] PDF uploaded successfully: a7778638-eba7-4a7f-a670-ca6b01d35aff.pdf
+2026-01-17 11:35:26,491 [ERROR] Failed to generate PDF for a7778638-eba7-4a7f-a670-ca6b01d35aff: PDF file not created
+2026-01-17 11:35:26,557 [INFO] Generating PDF for client e80e0b20-879f-4d75-8a8a-bfd3ba0775e5
+2026-01-17 11:35:26,557 [INFO] Rendering HTML from template
+2026-01-17 11:35:26,558 [INFO] Generating PDF in memory
+2026-01-17 11:35:26,589 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:26,640 [INFO] PDF uploaded successfully: e80e0b20-879f-4d75-8a8a-bfd3ba0775e5.pdf
+2026-01-17 11:35:26,641 [ERROR] Failed to generate PDF for e80e0b20-879f-4d75-8a8a-bfd3ba0775e5: PDF file not created
+2026-01-17 11:35:26,699 [INFO] Generating PDF for client be118143-0068-4359-8a26-99e934e34d72
+2026-01-17 11:35:26,700 [INFO] Rendering HTML from template
+2026-01-17 11:35:26,701 [INFO] Generating PDF in memory
+2026-01-17 11:35:26,733 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:26,786 [INFO] PDF uploaded successfully: be118143-0068-4359-8a26-99e934e34d72.pdf
+2026-01-17 11:35:26,787 [ERROR] Failed to generate PDF for be118143-0068-4359-8a26-99e934e34d72: PDF file not created
+2026-01-17 11:35:26,852 [INFO] Generating PDF for client e2dd60d0-e6e2-43e9-9e3e-17651aabf334
+2026-01-17 11:35:26,853 [INFO] Rendering HTML from template
+2026-01-17 11:35:26,854 [INFO] Generating PDF in memory
+2026-01-17 11:35:26,886 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:26,937 [INFO] PDF uploaded successfully: e2dd60d0-e6e2-43e9-9e3e-17651aabf334.pdf
+2026-01-17 11:35:26,938 [ERROR] Failed to generate PDF for e2dd60d0-e6e2-43e9-9e3e-17651aabf334: PDF file not created
+2026-01-17 11:35:26,996 [INFO] Generating PDF for client 24ab06d9-8aa5-434f-86e1-0a26c5639d48
+2026-01-17 11:35:26,997 [INFO] Rendering HTML from template
+2026-01-17 11:35:26,998 [INFO] Generating PDF in memory
+2026-01-17 11:35:27,028 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:27,076 [INFO] PDF uploaded successfully: 24ab06d9-8aa5-434f-86e1-0a26c5639d48.pdf
+2026-01-17 11:35:27,076 [ERROR] Failed to generate PDF for 24ab06d9-8aa5-434f-86e1-0a26c5639d48: PDF file not created
+2026-01-17 11:35:27,137 [INFO] Generating PDF for client 5d98393d-aad0-42ca-8ca3-f98735e0499d
+2026-01-17 11:35:27,138 [INFO] Rendering HTML from template
+2026-01-17 11:35:27,139 [INFO] Generating PDF in memory
+2026-01-17 11:35:27,173 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:27,239 [INFO] PDF uploaded successfully: 5d98393d-aad0-42ca-8ca3-f98735e0499d.pdf
+2026-01-17 11:35:27,240 [ERROR] Failed to generate PDF for 5d98393d-aad0-42ca-8ca3-f98735e0499d: PDF file not created
+2026-01-17 11:35:27,321 [INFO] Generating PDF for client c2fe69a7-a553-454c-a9d7-83fdfac467c3
+2026-01-17 11:35:27,321 [INFO] Rendering HTML from template
+2026-01-17 11:35:27,322 [INFO] Generating PDF in memory
+2026-01-17 11:35:27,355 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:27,411 [INFO] PDF uploaded successfully: c2fe69a7-a553-454c-a9d7-83fdfac467c3.pdf
+2026-01-17 11:35:27,412 [ERROR] Failed to generate PDF for c2fe69a7-a553-454c-a9d7-83fdfac467c3: PDF file not created
+2026-01-17 11:35:27,485 [INFO] Generating PDF for client ed909ea9-3bd4-483e-8dd0-9d2cb0337728
+2026-01-17 11:35:27,486 [INFO] Rendering HTML from template
+2026-01-17 11:35:27,486 [INFO] Generating PDF in memory
+2026-01-17 11:35:27,517 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:27,572 [INFO] PDF uploaded successfully: ed909ea9-3bd4-483e-8dd0-9d2cb0337728.pdf
+2026-01-17 11:35:27,573 [ERROR] Failed to generate PDF for ed909ea9-3bd4-483e-8dd0-9d2cb0337728: PDF file not created
+2026-01-17 11:35:27,650 [INFO] Generating PDF for client 3cb8f207-8b8f-4515-8d7b-44a6c818c453
+2026-01-17 11:35:27,652 [INFO] Rendering HTML from template
+2026-01-17 11:35:27,653 [INFO] Generating PDF in memory
+2026-01-17 11:35:27,696 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:27,753 [INFO] PDF uploaded successfully: 3cb8f207-8b8f-4515-8d7b-44a6c818c453.pdf
+2026-01-17 11:35:27,754 [ERROR] Failed to generate PDF for 3cb8f207-8b8f-4515-8d7b-44a6c818c453: PDF file not created
+2026-01-17 11:35:27,822 [INFO] Generating PDF for client e0bec317-9fad-47a7-9e2b-c0ba245b845b
+2026-01-17 11:35:27,822 [INFO] Rendering HTML from template
+2026-01-17 11:35:27,822 [INFO] Generating PDF in memory
+2026-01-17 11:35:27,858 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:27,916 [INFO] PDF uploaded successfully: e0bec317-9fad-47a7-9e2b-c0ba245b845b.pdf
+2026-01-17 11:35:27,917 [ERROR] Failed to generate PDF for e0bec317-9fad-47a7-9e2b-c0ba245b845b: PDF file not created
+2026-01-17 11:35:27,977 [INFO] Generating PDF for client c4918d11-86c4-4a5d-80f3-3579e1c8eada
+2026-01-17 11:35:27,977 [INFO] Rendering HTML from template
+2026-01-17 11:35:27,978 [INFO] Generating PDF in memory
+2026-01-17 11:35:28,009 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:28,063 [INFO] PDF uploaded successfully: c4918d11-86c4-4a5d-80f3-3579e1c8eada.pdf
+2026-01-17 11:35:28,063 [ERROR] Failed to generate PDF for c4918d11-86c4-4a5d-80f3-3579e1c8eada: PDF file not created
+2026-01-17 11:35:28,124 [INFO] Generating PDF for client 68108873-77d2-41cc-878d-5f08216d5e66
+2026-01-17 11:35:28,124 [INFO] Rendering HTML from template
+2026-01-17 11:35:28,126 [INFO] Generating PDF in memory
+2026-01-17 11:35:28,156 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:28,216 [INFO] PDF uploaded successfully: 68108873-77d2-41cc-878d-5f08216d5e66.pdf
+2026-01-17 11:35:28,217 [ERROR] Failed to generate PDF for 68108873-77d2-41cc-878d-5f08216d5e66: PDF file not created
+2026-01-17 11:35:28,283 [INFO] Generating PDF for client 0b5a08f2-d4da-4eb3-a270-2decea93636f
+2026-01-17 11:35:28,284 [INFO] Rendering HTML from template
+2026-01-17 11:35:28,284 [INFO] Generating PDF in memory
+2026-01-17 11:35:28,316 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:28,373 [INFO] PDF uploaded successfully: 0b5a08f2-d4da-4eb3-a270-2decea93636f.pdf
+2026-01-17 11:35:28,374 [ERROR] Failed to generate PDF for 0b5a08f2-d4da-4eb3-a270-2decea93636f: PDF file not created
+2026-01-17 11:35:28,446 [INFO] Generating PDF for client ad9f7d2c-fd25-44e5-a05c-efe7e04c799d
+2026-01-17 11:35:28,447 [INFO] Rendering HTML from template
+2026-01-17 11:35:28,447 [INFO] Generating PDF in memory
+2026-01-17 11:35:28,479 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:28,528 [INFO] PDF uploaded successfully: ad9f7d2c-fd25-44e5-a05c-efe7e04c799d.pdf
+2026-01-17 11:35:28,529 [ERROR] Failed to generate PDF for ad9f7d2c-fd25-44e5-a05c-efe7e04c799d: PDF file not created
+2026-01-17 11:35:28,586 [INFO] Generating PDF for client 47e0c950-e2e0-44e3-a0a0-942f6d10de81
+2026-01-17 11:35:28,586 [INFO] Rendering HTML from template
+2026-01-17 11:35:28,587 [INFO] Generating PDF in memory
+2026-01-17 11:35:28,621 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:28,674 [INFO] PDF uploaded successfully: 47e0c950-e2e0-44e3-a0a0-942f6d10de81.pdf
+2026-01-17 11:35:28,674 [ERROR] Failed to generate PDF for 47e0c950-e2e0-44e3-a0a0-942f6d10de81: PDF file not created
+2026-01-17 11:35:28,732 [INFO] Generating PDF for client 7db99723-15b5-4096-9fda-293e83d36b29
+2026-01-17 11:35:28,733 [INFO] Rendering HTML from template
+2026-01-17 11:35:28,733 [INFO] Generating PDF in memory
+2026-01-17 11:35:28,767 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:28,824 [INFO] PDF uploaded successfully: 7db99723-15b5-4096-9fda-293e83d36b29.pdf
+2026-01-17 11:35:28,825 [ERROR] Failed to generate PDF for 7db99723-15b5-4096-9fda-293e83d36b29: PDF file not created
+2026-01-17 11:35:28,889 [INFO] Generating PDF for client 6b507064-6fba-4a21-bdcc-542e4748108f
+2026-01-17 11:35:28,890 [INFO] Rendering HTML from template
+2026-01-17 11:35:28,890 [INFO] Generating PDF in memory
+2026-01-17 11:35:28,924 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:28,981 [INFO] PDF uploaded successfully: 6b507064-6fba-4a21-bdcc-542e4748108f.pdf
+2026-01-17 11:35:28,982 [ERROR] Failed to generate PDF for 6b507064-6fba-4a21-bdcc-542e4748108f: PDF file not created
+2026-01-17 11:35:29,058 [INFO] Generating PDF for client 2b34e984-019b-4444-9c38-1b239a4228d7
+2026-01-17 11:35:29,058 [INFO] Rendering HTML from template
+2026-01-17 11:35:29,059 [INFO] Generating PDF in memory
+2026-01-17 11:35:29,092 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:29,148 [INFO] PDF uploaded successfully: 2b34e984-019b-4444-9c38-1b239a4228d7.pdf
+2026-01-17 11:35:29,149 [ERROR] Failed to generate PDF for 2b34e984-019b-4444-9c38-1b239a4228d7: PDF file not created
+2026-01-17 11:35:29,207 [INFO] Generating PDF for client 50d94dfa-76c4-4e6d-9865-c2ae0e80c93e
+2026-01-17 11:35:29,207 [INFO] Rendering HTML from template
+2026-01-17 11:35:29,208 [INFO] Generating PDF in memory
+2026-01-17 11:35:29,244 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:29,299 [INFO] PDF uploaded successfully: 50d94dfa-76c4-4e6d-9865-c2ae0e80c93e.pdf
+2026-01-17 11:35:29,300 [ERROR] Failed to generate PDF for 50d94dfa-76c4-4e6d-9865-c2ae0e80c93e: PDF file not created
+2026-01-17 11:35:29,368 [INFO] Generating PDF for client 7820deb0-46ac-4a52-9388-9506eafd95d3
+2026-01-17 11:35:29,368 [INFO] Rendering HTML from template
+2026-01-17 11:35:29,369 [INFO] Generating PDF in memory
+2026-01-17 11:35:29,403 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:29,457 [INFO] PDF uploaded successfully: 7820deb0-46ac-4a52-9388-9506eafd95d3.pdf
+2026-01-17 11:35:29,457 [ERROR] Failed to generate PDF for 7820deb0-46ac-4a52-9388-9506eafd95d3: PDF file not created
+2026-01-17 11:35:29,523 [INFO] Generating PDF for client bff7d51a-72ee-4054-a19a-5e7dec1ffedc
+2026-01-17 11:35:29,524 [INFO] Rendering HTML from template
+2026-01-17 11:35:29,525 [INFO] Generating PDF in memory
+2026-01-17 11:35:29,558 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:29,612 [INFO] PDF uploaded successfully: bff7d51a-72ee-4054-a19a-5e7dec1ffedc.pdf
+2026-01-17 11:35:29,612 [ERROR] Failed to generate PDF for bff7d51a-72ee-4054-a19a-5e7dec1ffedc: PDF file not created
+2026-01-17 11:35:29,679 [INFO] Generating PDF for client 1692631c-49e3-4191-9ef0-a09da14b4eb7
+2026-01-17 11:35:29,680 [INFO] Rendering HTML from template
+2026-01-17 11:35:29,680 [INFO] Generating PDF in memory
+2026-01-17 11:35:29,715 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:29,781 [INFO] PDF uploaded successfully: 1692631c-49e3-4191-9ef0-a09da14b4eb7.pdf
+2026-01-17 11:35:29,781 [ERROR] Failed to generate PDF for 1692631c-49e3-4191-9ef0-a09da14b4eb7: PDF file not created
+2026-01-17 11:35:29,857 [INFO] Generating PDF for client 8f7e5d20-01e3-4d36-850c-83feadebc8f2
+2026-01-17 11:35:29,858 [INFO] Rendering HTML from template
+2026-01-17 11:35:29,858 [INFO] Generating PDF in memory
+2026-01-17 11:35:29,891 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:29,941 [INFO] PDF uploaded successfully: 8f7e5d20-01e3-4d36-850c-83feadebc8f2.pdf
+2026-01-17 11:35:29,942 [ERROR] Failed to generate PDF for 8f7e5d20-01e3-4d36-850c-83feadebc8f2: PDF file not created
+2026-01-17 11:35:30,012 [INFO] Generating PDF for client 12b04918-f76e-41cf-8d2d-10e74d6c91ad
+2026-01-17 11:35:30,012 [INFO] Rendering HTML from template
+2026-01-17 11:35:30,013 [INFO] Generating PDF in memory
+2026-01-17 11:35:30,043 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:30,094 [INFO] PDF uploaded successfully: 12b04918-f76e-41cf-8d2d-10e74d6c91ad.pdf
+2026-01-17 11:35:30,094 [ERROR] Failed to generate PDF for 12b04918-f76e-41cf-8d2d-10e74d6c91ad: PDF file not created
+2026-01-17 11:35:30,170 [INFO] Generating PDF for client 9dacce81-4b59-4e3e-aede-5bf1b7fb0305
+2026-01-17 11:35:30,172 [INFO] Rendering HTML from template
+2026-01-17 11:35:30,173 [INFO] Generating PDF in memory
+2026-01-17 11:35:30,219 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:30,276 [INFO] PDF uploaded successfully: 9dacce81-4b59-4e3e-aede-5bf1b7fb0305.pdf
+2026-01-17 11:35:30,276 [ERROR] Failed to generate PDF for 9dacce81-4b59-4e3e-aede-5bf1b7fb0305: PDF file not created
+2026-01-17 11:35:30,342 [INFO] Generating PDF for client 3dd8d090-5840-4ac2-aaaf-ad74f83dac19
+2026-01-17 11:35:30,342 [INFO] Rendering HTML from template
+2026-01-17 11:35:30,343 [INFO] Generating PDF in memory
+2026-01-17 11:35:30,378 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:30,437 [INFO] PDF uploaded successfully: 3dd8d090-5840-4ac2-aaaf-ad74f83dac19.pdf
+2026-01-17 11:35:30,438 [ERROR] Failed to generate PDF for 3dd8d090-5840-4ac2-aaaf-ad74f83dac19: PDF file not created
+2026-01-17 11:35:30,500 [INFO] Generating PDF for client bdc2a58f-9450-4221-bd4e-706eec31fe76
+2026-01-17 11:35:30,500 [INFO] Rendering HTML from template
+2026-01-17 11:35:30,501 [INFO] Generating PDF in memory
+2026-01-17 11:35:30,534 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:30,593 [INFO] PDF uploaded successfully: bdc2a58f-9450-4221-bd4e-706eec31fe76.pdf
+2026-01-17 11:35:30,593 [ERROR] Failed to generate PDF for bdc2a58f-9450-4221-bd4e-706eec31fe76: PDF file not created
+2026-01-17 11:35:30,662 [INFO] Generating PDF for client b48a2032-cb4c-40b6-a383-93741875b4d1
+2026-01-17 11:35:30,663 [INFO] Rendering HTML from template
+2026-01-17 11:35:30,664 [INFO] Generating PDF in memory
+2026-01-17 11:35:30,696 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:30,753 [INFO] PDF uploaded successfully: b48a2032-cb4c-40b6-a383-93741875b4d1.pdf
+2026-01-17 11:35:30,753 [ERROR] Failed to generate PDF for b48a2032-cb4c-40b6-a383-93741875b4d1: PDF file not created
+2026-01-17 11:35:30,821 [INFO] Generating PDF for client 9ee5f315-25fd-45fe-838e-56c71b36cf74
+2026-01-17 11:35:30,822 [INFO] Rendering HTML from template
+2026-01-17 11:35:30,823 [INFO] Generating PDF in memory
+2026-01-17 11:35:30,856 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:30,914 [INFO] PDF uploaded successfully: 9ee5f315-25fd-45fe-838e-56c71b36cf74.pdf
+2026-01-17 11:35:30,914 [ERROR] Failed to generate PDF for 9ee5f315-25fd-45fe-838e-56c71b36cf74: PDF file not created
+2026-01-17 11:35:30,987 [INFO] Generating PDF for client 30aeca10-9416-4eb8-abbd-cd459c6aa2d6
+2026-01-17 11:35:30,987 [INFO] Rendering HTML from template
+2026-01-17 11:35:30,988 [INFO] Generating PDF in memory
+2026-01-17 11:35:31,022 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:31,071 [INFO] PDF uploaded successfully: 30aeca10-9416-4eb8-abbd-cd459c6aa2d6.pdf
+2026-01-17 11:35:31,072 [ERROR] Failed to generate PDF for 30aeca10-9416-4eb8-abbd-cd459c6aa2d6: PDF file not created
+2026-01-17 11:35:31,129 [INFO] Generating PDF for client 16d3b4d7-8942-4f82-bbe4-3adac5183041
+2026-01-17 11:35:31,129 [INFO] Rendering HTML from template
+2026-01-17 11:35:31,130 [INFO] Generating PDF in memory
+2026-01-17 11:35:31,163 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:31,216 [INFO] PDF uploaded successfully: 16d3b4d7-8942-4f82-bbe4-3adac5183041.pdf
+2026-01-17 11:35:31,217 [ERROR] Failed to generate PDF for 16d3b4d7-8942-4f82-bbe4-3adac5183041: PDF file not created
+2026-01-17 11:35:31,282 [INFO] Generating PDF for client 9076f03a-bf90-4c2e-b11d-e0a24bef8c80
+2026-01-17 11:35:31,283 [INFO] Rendering HTML from template
+2026-01-17 11:35:31,284 [INFO] Generating PDF in memory
+2026-01-17 11:35:31,316 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:31,372 [INFO] PDF uploaded successfully: 9076f03a-bf90-4c2e-b11d-e0a24bef8c80.pdf
+2026-01-17 11:35:31,373 [ERROR] Failed to generate PDF for 9076f03a-bf90-4c2e-b11d-e0a24bef8c80: PDF file not created
+2026-01-17 11:35:31,436 [INFO] Generating PDF for client 1b606f24-ed2a-4010-b13e-5798b5a0a7f1
+2026-01-17 11:35:31,436 [INFO] Rendering HTML from template
+2026-01-17 11:35:31,437 [INFO] Generating PDF in memory
+2026-01-17 11:35:31,470 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:31,531 [INFO] PDF uploaded successfully: 1b606f24-ed2a-4010-b13e-5798b5a0a7f1.pdf
+2026-01-17 11:35:31,532 [ERROR] Failed to generate PDF for 1b606f24-ed2a-4010-b13e-5798b5a0a7f1: PDF file not created
+2026-01-17 11:35:31,588 [INFO] Generating PDF for client bdbbddb5-6989-4396-9126-56c071942bc9
+2026-01-17 11:35:31,589 [INFO] Rendering HTML from template
+2026-01-17 11:35:31,590 [INFO] Generating PDF in memory
+2026-01-17 11:35:31,621 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:31,672 [INFO] PDF uploaded successfully: bdbbddb5-6989-4396-9126-56c071942bc9.pdf
+2026-01-17 11:35:31,673 [ERROR] Failed to generate PDF for bdbbddb5-6989-4396-9126-56c071942bc9: PDF file not created
+2026-01-17 11:35:31,742 [INFO] Generating PDF for client 2a85a478-86d5-4872-925b-16d6cc5cfbc2
+2026-01-17 11:35:31,743 [INFO] Rendering HTML from template
+2026-01-17 11:35:31,743 [INFO] Generating PDF in memory
+2026-01-17 11:35:31,778 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:31,830 [INFO] PDF uploaded successfully: 2a85a478-86d5-4872-925b-16d6cc5cfbc2.pdf
+2026-01-17 11:35:31,831 [ERROR] Failed to generate PDF for 2a85a478-86d5-4872-925b-16d6cc5cfbc2: PDF file not created
+2026-01-17 11:35:31,905 [INFO] Generating PDF for client 4bd58e8c-4a74-477a-8b7d-248c1959640a
+2026-01-17 11:35:31,905 [INFO] Rendering HTML from template
+2026-01-17 11:35:31,906 [INFO] Generating PDF in memory
+2026-01-17 11:35:31,954 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:32,020 [INFO] PDF uploaded successfully: 4bd58e8c-4a74-477a-8b7d-248c1959640a.pdf
+2026-01-17 11:35:32,020 [ERROR] Failed to generate PDF for 4bd58e8c-4a74-477a-8b7d-248c1959640a: PDF file not created
+2026-01-17 11:35:32,092 [INFO] Generating PDF for client b10f8a42-939f-4727-8e2c-e40179c8ec01
+2026-01-17 11:35:32,092 [INFO] Rendering HTML from template
+2026-01-17 11:35:32,094 [INFO] Generating PDF in memory
+2026-01-17 11:35:32,125 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:32,173 [INFO] PDF uploaded successfully: b10f8a42-939f-4727-8e2c-e40179c8ec01.pdf
+2026-01-17 11:35:32,174 [ERROR] Failed to generate PDF for b10f8a42-939f-4727-8e2c-e40179c8ec01: PDF file not created
+2026-01-17 11:35:32,232 [INFO] Generating PDF for client 38616bf5-761a-47c9-891a-597edb971d23
+2026-01-17 11:35:32,232 [INFO] Rendering HTML from template
+2026-01-17 11:35:32,233 [INFO] Generating PDF in memory
+2026-01-17 11:35:32,264 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:32,314 [INFO] PDF uploaded successfully: 38616bf5-761a-47c9-891a-597edb971d23.pdf
+2026-01-17 11:35:32,315 [ERROR] Failed to generate PDF for 38616bf5-761a-47c9-891a-597edb971d23: PDF file not created
+2026-01-17 11:35:32,374 [INFO] Generating PDF for client 27a28b2b-a98c-4114-9610-006045db69b2
+2026-01-17 11:35:32,374 [INFO] Rendering HTML from template
+2026-01-17 11:35:32,375 [INFO] Generating PDF in memory
+2026-01-17 11:35:32,408 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:32,458 [INFO] PDF uploaded successfully: 27a28b2b-a98c-4114-9610-006045db69b2.pdf
+2026-01-17 11:35:32,458 [ERROR] Failed to generate PDF for 27a28b2b-a98c-4114-9610-006045db69b2: PDF file not created
+2026-01-17 11:35:32,523 [INFO] Generating PDF for client c93bb5a7-d139-4c2e-8e90-b2d7f80ab38c
+2026-01-17 11:35:32,523 [INFO] Rendering HTML from template
+2026-01-17 11:35:32,524 [INFO] Generating PDF in memory
+2026-01-17 11:35:32,557 [INFO] Uploading PDF to MinIO
+2026-01-17 11:35:32,608 [INFO] PDF uploaded successfully: c93bb5a7-d139-4c2e-8e90-b2d7f80ab38c.pdf
+2026-01-17 11:35:32,608 [ERROR] Failed to generate PDF for c93bb5a7-d139-4c2e-8e90-b2d7f80ab38c: PDF file not created
+2026-01-17 11:35:32,707 [INFO] Task 90f18811-29fb-4f80-a923-1e91a122ec91 completed successfully
+2026-01-17 11:38:13,714 [INFO] Worker started for range 1 - 1
+2026-01-17 11:38:13,752 [INFO] Job created: 07e447e0-3cba-44f6-89dd-6b83712884b4
+2026-01-17 11:38:13,793 [INFO] Task created: d10ed376-3dd0-4bec-96d3-849c50b88f23
+2026-01-17 11:38:13,838 [INFO] Fetched 1 DB rows
+2026-01-17 11:38:13,838 [INFO] Grouped into 1 clients
+2026-01-17 11:38:13,839 [INFO] Generating PDF for client 4271d613-8bb4-4ef1-8ee8-71a1d103672f
+2026-01-17 11:38:13,839 [INFO] Rendering HTML from template
+2026-01-17 11:38:13,847 [INFO] Generating PDF in memory
+2026-01-17 11:38:13,890 [INFO] Uploading PDF to MinIO
+2026-01-17 11:38:13,997 [INFO] PDF uploaded successfully: 4271d613-8bb4-4ef1-8ee8-71a1d103672f.pdf
+2026-01-17 11:38:13,998 [ERROR] Failed to generate PDF for 4271d613-8bb4-4ef1-8ee8-71a1d103672f: PDF file not created
+2026-01-17 11:38:14,108 [INFO] Task d10ed376-3dd0-4bec-96d3-849c50b88f23 completed successfully
+2026-01-17 11:39:31,281 [INFO] Worker started for range 1 - 1
+2026-01-17 11:39:31,318 [INFO] Job created: caf0381e-e96d-49a9-9738-03dbde4523b4
+2026-01-17 11:39:31,356 [INFO] Task created: be31ce62-e7ff-4ca7-9178-fa5885e15f03
+2026-01-17 11:39:31,400 [INFO] Fetched 1 DB rows
+2026-01-17 11:39:31,400 [INFO] Grouped into 1 clients
+2026-01-17 11:39:31,401 [INFO] Generating PDF for client 4271d613-8bb4-4ef1-8ee8-71a1d103672f
+2026-01-17 11:39:31,401 [INFO] Rendering HTML from template
+2026-01-17 11:39:31,408 [INFO] Generating PDF in memory
+2026-01-17 11:39:31,452 [INFO] Uploading PDF to MinIO
+2026-01-17 11:39:31,545 [INFO] PDF uploaded successfully: 4271d613-8bb4-4ef1-8ee8-71a1d103672f.pdf
+2026-01-17 11:39:31,546 [INFO] PDF generated successfully: ./generated_pdfs\4271d613-8bb4-4ef1-8ee8-71a1d103672f.pdf
+2026-01-17 11:39:31,605 [INFO] Task be31ce62-e7ff-4ca7-9178-fa5885e15f03 completed successfully
+2026-01-17 11:40:12,530 [INFO] Worker started for range 1 - 1
+2026-01-17 11:40:12,566 [INFO] Job created: 54e722f7-2abe-4770-abcf-1e5911a3c80c
+2026-01-17 11:40:12,605 [INFO] Task created: 3b58c353-2747-4764-bad7-05dc19899d9d
+2026-01-17 11:40:12,640 [INFO] Fetched 1 DB rows
+2026-01-17 11:40:12,640 [INFO] Grouped into 1 clients
+2026-01-17 11:40:12,641 [INFO] Generating PDF for client 4271d613-8bb4-4ef1-8ee8-71a1d103672f
+2026-01-17 11:40:12,641 [INFO] Rendering HTML from template
+2026-01-17 11:40:12,647 [INFO] Generating PDF in memory
+2026-01-17 11:40:12,691 [INFO] Uploading PDF to MinIO
+2026-01-17 11:40:12,796 [INFO] PDF uploaded successfully: 4271d613-8bb4-4ef1-8ee8-71a1d103672f.pdf
+2026-01-17 11:40:12,797 [INFO] PDF generated successfully: ./generated_pdfs\4271d613-8bb4-4ef1-8ee8-71a1d103672f.pdf
+2026-01-17 11:40:12,874 [INFO] Task 3b58c353-2747-4764-bad7-05dc19899d9d completed successfully
+2026-01-17 13:00:11,358 [INFO] Worker started for range 1 - 10
+2026-01-17 13:00:11,405 [INFO] Job created: c45e9bd1-e6ce-42bd-a210-3a1c6dc8f6f3
+2026-01-17 13:00:11,437 [INFO] Task created: 83c7cf2b-b2a0-4635-b64e-703f59b6b393
+2026-01-17 13:00:11,471 [INFO] Fetched 10 DB rows
+2026-01-17 13:00:11,471 [INFO] Grouped into 10 clients
+2026-01-17 13:00:11,472 [INFO] Generating PDF for client 59149b87-c5b6-4638-aa68-012f52d348b1
+2026-01-17 13:00:11,472 [INFO] Rendering HTML from template
+2026-01-17 13:00:11,478 [INFO] Generating PDF in memory
+2026-01-17 13:00:11,521 [INFO] Uploading PDF to MinIO
+2026-01-17 13:00:11,635 [INFO] PDF uploaded successfully: 59149b87-c5b6-4638-aa68-012f52d348b1.pdf
+2026-01-17 13:00:11,635 [INFO] PDF generated successfully: ./generated_pdfs\59149b87-c5b6-4638-aa68-012f52d348b1.pdf
+2026-01-17 13:00:11,669 [INFO] Generating PDF for client 3063d4b3-0e2a-4aab-ba5b-3365d7be7a9a
+2026-01-17 13:00:11,669 [INFO] Rendering HTML from template
+2026-01-17 13:00:11,670 [INFO] Generating PDF in memory
+2026-01-17 13:00:11,700 [INFO] Uploading PDF to MinIO
+2026-01-17 13:00:11,765 [INFO] PDF uploaded successfully: 3063d4b3-0e2a-4aab-ba5b-3365d7be7a9a.pdf
+2026-01-17 13:00:11,766 [INFO] PDF generated successfully: ./generated_pdfs\3063d4b3-0e2a-4aab-ba5b-3365d7be7a9a.pdf
+2026-01-17 13:00:11,798 [INFO] Generating PDF for client ad4e59b7-2a7a-43ee-8805-33cc087574c2
+2026-01-17 13:00:11,799 [INFO] Rendering HTML from template
+2026-01-17 13:00:11,799 [INFO] Generating PDF in memory
+2026-01-17 13:00:11,830 [INFO] Uploading PDF to MinIO
+2026-01-17 13:00:11,896 [INFO] PDF uploaded successfully: ad4e59b7-2a7a-43ee-8805-33cc087574c2.pdf
+2026-01-17 13:00:11,896 [INFO] PDF generated successfully: ./generated_pdfs\ad4e59b7-2a7a-43ee-8805-33cc087574c2.pdf
+2026-01-17 13:00:11,935 [INFO] Generating PDF for client bf99d893-85ea-42e3-8b2d-95a92f480fe3
+2026-01-17 13:00:11,935 [INFO] Rendering HTML from template
+2026-01-17 13:00:11,936 [INFO] Generating PDF in memory
+2026-01-17 13:00:11,966 [INFO] Uploading PDF to MinIO
+2026-01-17 13:00:12,038 [INFO] PDF uploaded successfully: bf99d893-85ea-42e3-8b2d-95a92f480fe3.pdf
+2026-01-17 13:00:12,039 [INFO] PDF generated successfully: ./generated_pdfs\bf99d893-85ea-42e3-8b2d-95a92f480fe3.pdf
+2026-01-17 13:00:12,076 [INFO] Generating PDF for client 3d1a373a-0577-40b3-b88a-51b1d9bb769a
+2026-01-17 13:00:12,076 [INFO] Rendering HTML from template
+2026-01-17 13:00:12,077 [INFO] Generating PDF in memory
+2026-01-17 13:00:12,108 [INFO] Uploading PDF to MinIO
+2026-01-17 13:00:12,174 [INFO] PDF uploaded successfully: 3d1a373a-0577-40b3-b88a-51b1d9bb769a.pdf
+2026-01-17 13:00:12,175 [INFO] PDF generated successfully: ./generated_pdfs\3d1a373a-0577-40b3-b88a-51b1d9bb769a.pdf
+2026-01-17 13:00:12,204 [INFO] Generating PDF for client 39583949-f920-4b9b-ba00-f48454fb0c45
+2026-01-17 13:00:12,205 [INFO] Rendering HTML from template
+2026-01-17 13:00:12,205 [INFO] Generating PDF in memory
+2026-01-17 13:00:12,236 [INFO] Uploading PDF to MinIO
+2026-01-17 13:00:12,305 [INFO] PDF uploaded successfully: 39583949-f920-4b9b-ba00-f48454fb0c45.pdf
+2026-01-17 13:00:12,306 [INFO] PDF generated successfully: ./generated_pdfs\39583949-f920-4b9b-ba00-f48454fb0c45.pdf
+2026-01-17 13:00:12,342 [INFO] Generating PDF for client b0ca6fc1-be90-4dba-b7e1-ecf7161dee19
+2026-01-17 13:00:12,343 [INFO] Rendering HTML from template
+2026-01-17 13:00:12,343 [INFO] Generating PDF in memory
+2026-01-17 13:00:12,376 [INFO] Uploading PDF to MinIO
+2026-01-17 13:00:12,464 [INFO] PDF uploaded successfully: b0ca6fc1-be90-4dba-b7e1-ecf7161dee19.pdf
+2026-01-17 13:00:12,465 [INFO] PDF generated successfully: ./generated_pdfs\b0ca6fc1-be90-4dba-b7e1-ecf7161dee19.pdf
+2026-01-17 13:00:12,505 [INFO] Generating PDF for client a7f48f78-ab2b-4408-a4ba-bcf8e144162b
+2026-01-17 13:00:12,505 [INFO] Rendering HTML from template
+2026-01-17 13:00:12,506 [INFO] Generating PDF in memory
+2026-01-17 13:00:12,546 [INFO] Uploading PDF to MinIO
+2026-01-17 13:00:12,632 [INFO] PDF uploaded successfully: a7f48f78-ab2b-4408-a4ba-bcf8e144162b.pdf
+2026-01-17 13:00:12,633 [INFO] PDF generated successfully: ./generated_pdfs\a7f48f78-ab2b-4408-a4ba-bcf8e144162b.pdf
+2026-01-17 13:00:12,680 [INFO] Generating PDF for client af04cf13-ea94-4e00-ba14-737cc71466f1
+2026-01-17 13:00:12,681 [INFO] Rendering HTML from template
+2026-01-17 13:00:12,681 [INFO] Generating PDF in memory
+2026-01-17 13:00:12,715 [INFO] Uploading PDF to MinIO
+2026-01-17 13:00:12,789 [INFO] PDF uploaded successfully: af04cf13-ea94-4e00-ba14-737cc71466f1.pdf
+2026-01-17 13:00:12,789 [INFO] PDF generated successfully: ./generated_pdfs\af04cf13-ea94-4e00-ba14-737cc71466f1.pdf
+2026-01-17 13:00:12,830 [INFO] Generating PDF for client 4271d613-8bb4-4ef1-8ee8-71a1d103672f
+2026-01-17 13:00:12,830 [INFO] Rendering HTML from template
+2026-01-17 13:00:12,830 [INFO] Generating PDF in memory
+2026-01-17 13:00:12,861 [INFO] Uploading PDF to MinIO
+2026-01-17 13:00:12,926 [INFO] PDF uploaded successfully: 4271d613-8bb4-4ef1-8ee8-71a1d103672f.pdf
+2026-01-17 13:00:12,927 [INFO] PDF generated successfully: ./generated_pdfs\4271d613-8bb4-4ef1-8ee8-71a1d103672f.pdf
+2026-01-17 13:00:12,992 [INFO] Task 83c7cf2b-b2a0-4635-b64e-703f59b6b393 completed successfully

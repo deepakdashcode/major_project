@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { font-family: Arial; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { border: 1px solid #333; padding: 8px; }
+        th { background: #f2f2f2; }
+    </style>
+</head>
+<body>
+
+<h2>Client Financial Report</h2>
+
+<p>
+<b>Name:</b> {{ client.first_name }} {{ client.last_name }}<br>
+<b>Email:</b> {{ client.email }}<br>
+<b>Total Invested:</b> Rs {{ summary.total_invested }}
+</p>
+
+<h3>Investments</h3>
+<table>
+<tr>
+    <th>Plan</th>
+    <th>Scheme</th>
+    <th>Fund</th>
+    <th>Amount</th>
+</tr>
+
+{% for inv in investments %}
+<tr>
+    <td>{{ inv.plan_name }}</td>
+    <td>{{ inv.scheme_name }}</td>
+    <td>{{ inv.fund_name }}</td>
+    <td>Rs {{ inv.amount_invested }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>

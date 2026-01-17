@@ -1,0 +1,29 @@
+# Python virtual environments
+.venv
+venv
+env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+
+# Git
+.git
+.gitignore
+
+# Docker
+Dockerfile
+docker-compose.yml
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Local output (PDFs, temp files)
+generated_pdfs/
+
+docker-command.txt
